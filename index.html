@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EMDR trauma therapy for survivors of abuse, anxiety, and cultural trauma. Bilingual (English, Spanish, Haitian Creole) virtual care across New Jersey.">
+    <meta name="keywords" content="EMDR therapist New Jersey, trauma therapy, bilingual therapist NJ, telehealth counseling, anxiety treatment">
+    <title>EMDR & Trauma Therapy for New Jersey | Vida Wellness & Counseling</title>
+    <link rel="canonical" href="https://www.vidawellnesscounseling.com/">
+    <style>
+/* Vida Wellness — Main Stylesheet */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --primary: #1a5f4a; --secondary: #2a8b6b; --accent: #16e08a; --dark: #0d1321; --light: #f8f9fa; --text: #333; --border: #ddd; --shadow: 0 2px 8px rgba(0,0,0,0.1); }
+html { scroll-behavior: smooth; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; color: var(--text); background: white; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.navbar { background: white; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow); }
+.navbar .container { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+.logo h2 { color: var(--primary); font-size: 1.5em; }
+.logo p { font-size: 0.75em; color: var(--secondary); margin-top: -5px; }
+.nav-links { display: flex; list-style: none; gap: 30px; align-items: center; }
+.nav-links a { text-decoration: none; color: var(--text); font-weight: 500; transition: color 0.3s; }
+.nav-links a:hover { color: var(--primary); }
+.cta-button { background: var(--primary); color: white !important; padding: 10px 20px; border-radius: 4px; transition: background 0.3s; }
+.cta-button:hover { background: var(--secondary) !important; }
+.hero { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); color: white; padding: 100px 20px; text-align: center; }
+.hero h1 { font-size: 2.5em; margin-bottom: 20px; line-height: 1.2; }
+.hero p { font-size: 1.2em; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; opacity: 0.95; }
+.btn { display: inline-block; padding: 12px 30px; border-radius: 4px; text-decoration: none; font-weight: 600; transition: all 0.3s; cursor: pointer; border: none; font-size: 1em; }
+.btn-primary { background: var(--accent); color: var(--dark); }
+.btn-primary:hover { background: #0dd682; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(22, 224, 138, 0.3); }
+.btn-large { padding: 16px 40px; font-size: 1.1em; }
+.cta-bar { background: var(--light); padding: 30px 20px; border-bottom: 1px solid var(--border); }
+.cta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; text-align: center; }
+.cta-grid div { padding: 15px; }
+.cta-grid strong { color: var(--primary); display: block; margin-bottom: 5px; }
+.services { padding: 80px 20px; background: white; }
+.services h2, .about h2, .faq h2, .contact-cta h2 { text-align: center; font-size: 2em; margin-bottom: 50px; color: var(--primary); }
+.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.service-card { background: var(--light); padding: 30px; border-radius: 8px; border-left: 4px solid var(--accent); transition: transform 0.3s, box-shadow 0.3s; }
+.service-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+.service-card h3 { color: var(--primary); margin-bottom: 15px; }
+.service-card p { color: #666; margin-bottom: 15px; }
+.service-card a { color: var(--secondary); text-decoration: none; font-weight: 600; }
+.service-card a:hover { color: var(--primary); }
+.service-area { background: var(--light); padding: 60px 20px; text-align: center; }
+.counties { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin: 30px 0; }
+.counties div { background: white; padding: 15px; border-radius: 4px; border: 1px solid var(--border); font-weight: 500; color: var(--primary); }
+.about { padding: 80px 20px; background: white; }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.team-member { background: var(--light); padding: 30px; border-radius: 8px; }
+.team-member h3 { color: var(--primary); margin-bottom: 10px; }
+.team-member p { margin-bottom: 10px; color: #666; }
+.team-member strong { color: var(--secondary); }
+.testimonials { padding: 80px 20px; background: var(--light); }
+.testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.testimonial { background: white; padding: 30px; border-radius: 8px; border-left: 4px solid var(--accent); }
+.testimonial p:first-child { color: var(--accent); font-size: 1.2em; margin-bottom: 15px; }
+.testimonial p:nth-child(2) { font-style: italic; color: #666; margin-bottom: 15px; }
+.testimonial p:last-child { color: var(--secondary); font-size: 0.9em; }
+.how-it-works { padding: 80px 20px; background: white; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; }
+.step { text-align: center; }
+.step-num { display: inline-flex; align-items: center; justify-content: center; width: 50px; height: 50px; background: var(--primary); color: white; border-radius: 50%; font-weight: bold; font-size: 1.5em; margin-bottom: 15px; }
+.step h3 { color: var(--primary); margin-bottom: 10px; }
+.step p { color: #666; }
+.faq { padding: 80px 20px; background: var(--light); }
+.faq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 20px; }
+details { background: white; padding: 20px; border-radius: 4px; border: 1px solid var(--border); }
+summary { cursor: pointer; font-weight: 600; color: var(--primary); user-select: none; }
+summary:hover { color: var(--secondary); }
+details p { margin-top: 15px; color: #666; line-height: 1.8; }
+details a { color: var(--secondary); text-decoration: none; }
+details a:hover { text-decoration: underline; }
+.contact-cta { padding: 80px 20px; background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); color: white; text-align: center; }
+.contact-cta h2 { color: white; }
+.contact-cta p { margin: 15px 0; }
+.contact-cta a { color: var(--accent); text-decoration: none; }
+.contact-cta a:hover { text-decoration: underline; }
+footer { background: var(--dark); color: white; padding: 40px 20px; text-align: center; }
+footer p { margin: 10px 0; }
+footer a { color: var(--accent); text-decoration: none; }
+footer a:hover { text-decoration: underline; }
+@media (max-width: 768px) { .nav-links { gap: 15px; flex-wrap: wrap; } .logo { flex: 1; } .hero h1 { font-size: 1.8em; } .hero p { font-size: 1em; } .services h2, .about h2, .faq h2, .contact-cta h2 { font-size: 1.5em; } .faq-grid { grid-template-columns: 1fr; } }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "Vida Wellness and Counseling Services",
+      "description": "Telehealth EMDR trauma therapy, bilingual EN/ES/Haitian Creole",
+      "url": "https://www.vidawellnesscounseling.com",
+      "telephone": "(201) 335-8271",
+      "email": "info@vidawellnesscounseling.com",
+      "serviceArea": {
+        "@type": "State",
+        "name": "New Jersey"
+      },
+      "areaServed": ["Bergen County", "Hudson County", "Essex County", "Passaic County", "Union County", "Middlesex County"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "US",
+        "addressRegion": "NJ",
+        "streetAddress": "Virtual/Telehealth Only"
+      },
+      "priceRange": "[DATA NEEDED]",
+      "sameAs": [
+        "https://www.zocdoc.com/practice/vida-wellness-and-counseling-services-99337",
+        "https://www.psychologytoday.com/us/therapists/maria-luisa-molina-hackensack-nj/1118120",
+        "https://www.linkedin.com/company/vida-wellness-counseling"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Maria Luisa Molina",
+        "credential": "LCSW, EMDR-certified"
+      },
+      "staff": [
+        {
+          "@type": "Person",
+          "name": "Maria Luisa Molina",
+          "credential": "LCSW, EMDR-Certified",
+          "description": "Founder, specializes in trauma and cultural identity"
+        },
+        {
+          "@type": "Person",
+          "name": "Berline Joseph",
+          "credential": "LSW",
+          "description": "Trauma specialist, EMDR-trained"
+        },
+        {
+          "@type": "Person",
+          "name": "Kaetlynn Ayala",
+          "credential": "LSW",
+          "description": "Life transitions and relationship challenges"
+        },
+        {
+          "@type": "Person",
+          "name": "Grace Ardila",
+          "credential": "LCSW",
+          "description": "Anxiety, burnout, integrative modalities"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>Vida Wellness</h2>
+                <p>Trauma-Informed Therapy</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="insurance-pricing.html">Insurance & Fees</a></li>
+                <li><a href="#contact" class="cta-button">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>EMDR & Trauma Therapy for New Jersey — Telehealth in English, Spanish & Haitian Creole</h1>
+            <p>Heal from trauma, anxiety, and cultural wounds at your own pace — with a therapist who understands both your nervous system and your story.</p>
+            <a href="https://calendly.com/[DATA_NEEDED]" class="btn btn-primary">Schedule Your Free 15-Min Consult</a>
+        </div>
+    </section>
+
+    <!-- Quick CTA Section -->
+    <section class="cta-bar">
+        <div class="container">
+            <div class="cta-grid">
+                <div>
+                    <strong>Specialties:</strong> EMDR, CBT, DBT, Trauma, Anxiety, DV/SA Survivor Care
+                </div>
+                <div>
+                    <strong>Languages:</strong> English, Spanish, Haitian Creole
+                </div>
+                <div>
+                    <strong>How:</strong> 100% Virtual, Secure Video, Anywhere in NJ
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties / Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>What We Treat</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>Trauma & PTSD</h3>
+                    <p>EMDR-certified treatment for memories and experiences that still have a grip on your body — from accidents, assault, childhood abuse, or medical trauma.</p>
+                    <a href="emdr-hackensack.html">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Anxiety & Self-Doubt</h3>
+                    <p>For high-achieving adults whose anxiety and self-doubt don't match their accomplishments. CBT and mindfulness approaches to quiet the inner critic.</p>
+                    <a href="#services">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Domestic Violence & Sexual Assault Recovery</h3>
+                    <p>Trauma-informed, survivor-paced care for DV and SA survivors. We never rush you and never ask you to "just get over it."</p>
+                    <a href="#services">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Cultural & Intergenerational Trauma</h3>
+                    <p>Healing that honors your family story, immigration journey, and cultural identity — not therapy that treats culture as the problem.</p>
+                    <a href="trauma-therapy-latina-women.html">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Bilingual / Multilingual Care</h3>
+                    <p>Therapy in English, Spanish, or Haitian Creole. Sometimes the only way to heal is in the language you actually feel in.</p>
+                    <a href="spanish-therapist.html">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <h3>Anxiety & Depression</h3>
+                    <p>DBT skills and cognitive-behavioral strategies for anxiety, depression, and emotional overwhelm that feel unmanageable.</p>
+                    <a href="#services">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counties/Service Area -->
+    <section class="service-area">
+        <div class="container">
+            <h2>We Serve All of New Jersey</h2>
+            <p>100% virtual telehealth means you can be anywhere in the state — no commute, no office visit, no risk of running into someone you know in the waiting room.</p>
+            <div class="counties">
+                <div>Bergen County</div>
+                <div>Hudson County</div>
+                <div>Essex County</div>
+                <div>Passaic County</div>
+                <div>Union County</div>
+                <div>Middlesex County</div>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.9em; color: #666;">
+                Plus all other NJ counties via secure video from your phone, laptop, or tablet.
+            </p>
+        </div>
+    </section>
+
+    <!-- About / Team Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Meet Your Therapist</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <h3>Maria Luisa Molina, LCSW</h3>
+                    <p><strong>Credential:</strong> LCSW, EMDR-Certified, Certified Clinical Trauma Professional</p>
+                    <p>Founder of Vida Wellness. First-generation Latina. Specializes in EMDR therapy for trauma survivors, particularly those with cultural and intergenerational wounds. Maria is bilingual (English/Spanish) and brings 15+ years of trauma-informed care experience.</p>
+                </div>
+                <div class="team-member">
+                    <h3>Berline Joseph, LSW</h3>
+                    <p><strong>Credential:</strong> LSW, EMDR-Trained</p>
+                    <p>Specializes in trauma and cultural identity work. Brings a lived understanding of cultural resilience to therapy with Black and immigrant clients.</p>
+                </div>
+                <div class="team-member">
+                    <h3>Kaetlynn Ayala, LSW</h3>
+                    <p><strong>Credential:</strong> LSW</p>
+                    <p>Focuses on life transitions, relationship challenges, and identity exploration. Specializes in work with LGBTQ+ clients navigating family acceptance.</p>
+                </div>
+                <div class="team-member">
+                    <h3>Grace Ardila, LCSW</h3>
+                    <p><strong>Credential:</strong> LCSW, MSW</p>
+                    <p>Integrates EMDR, somatic work, and mindfulness for anxiety and burnout recovery. Specializes in high-achieving professionals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Clients Say</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: #666;">
+                HIPAA requires we protect client privacy, so we can't share identified testimonials. But real client reviews are available on <a href="https://www.zocdoc.com/practice/vida-wellness-and-counseling-services-99337" target="_blank">Zocdoc</a> and <a href="https://www.psychologytoday.com/us/therapists/maria-luisa-molina-hackensack-nj/1118120" target="_blank">Psychology Today</a>.
+            </p>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>★★★★★</p>
+                    <p>"EMDR actually moved the needle for me. Finally found someone who understands both the trauma and the culture."</p>
+                    <p><em>— DV Survivor, via Zocdoc</em></p>
+                </div>
+                <div class="testimonial">
+                    <p>★★★★★</p>
+                    <p>"Bilingual therapy made all the difference. Some feelings only make sense in Spanish."</p>
+                    <p><em>— Anxiety Client, via Psychology Today</em></p>
+                </div>
+                <div class="testimonial">
+                    <p>★★★★★</p>
+                    <p>"No commute, no waiting room anxiety, and actually understood. Best decision I made."</p>
+                    <p><em>— High-Achieving Professional, via Zocdoc</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How to Get Started</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h3>Free 15-Minute Consult</h3>
+                    <p>Schedule a no-pressure call to talk about what's going on and whether we're a fit. No obligation.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h3>Intake Session</h3>
+                    <p>We'll dive deeper into your history, goals, and treatment plan — all via secure video from your home.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h3>Ongoing Therapy</h3>
+                    <p>Weekly sessions (50 min) scheduled through our online portal. You control the pace and the progress.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <h3>Healing & Growth</h3>
+                    <p>Work toward your goals with a therapist who gets you. No judgment, no script, just real support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <details>
+                    <summary>What is EMDR and how does it work?</summary>
+                    <p>EMDR (Eye Movement Desensitization and Reprocessing) is an evidence-based therapy that helps your brain process traumatic memories. By using guided eye movements, we help your nervous system file the memory where it belongs — in the past — so it stops running your life.</p>
+                </details>
+                <details>
+                    <summary>Does EMDR therapy work over video?</summary>
+                    <p>Yes. Research and clinical practice support remote EMDR delivery, and it's how we provide all our services. You get the same specialized care without a commute.</p>
+                </details>
+                <details>
+                    <summary>Do I need a formal diagnosis to start therapy?</summary>
+                    <p>No. Many clients come without a diagnosis — they just know something feels stuck. We'll assess and work from where you are.</p>
+                </details>
+                <details>
+                    <summary>Is therapy covered by insurance?</summary>
+                    <p>Coverage varies by plan. See our <a href="insurance-pricing.html">Insurance & Fees page</a> for details, or ask during your free consult.</p>
+                </details>
+                <details>
+                    <summary>What if I've tried therapy before and it didn't work?</summary>
+                    <p>That's more common than you think. Sometimes it's the wrong therapist, the wrong modality, or the wrong timing. EMDR and trauma-specialized care work differently than traditional talk therapy.</p>
+                </details>
+                <details>
+                    <summary>How long does therapy usually take?</summary>
+                    <p>It depends on your goals and the work we're doing. Some clients see shifts in 8–12 sessions; others work longer-term. We'll discuss this in your first session.</p>
+                </details>
+                <details>
+                    <summary>Can I get therapy in Spanish or Haitian Creole?</summary>
+                    <p>Yes. All our clinicians work in English. Bilingual options are available in Spanish, Haitian Creole, or a mix — whatever feels most natural to you.</p>
+                </details>
+                <details>
+                    <summary>What if I need to reschedule or cancel?</summary>
+                    <p>Life happens. We have a flexible cancellation policy — see <a href="insurance-pricing.html">Insurance & Fees</a> for details.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="contact-cta">
+        <div class="container">
+            <h2>Ready to Start Healing?</h2>
+            <p>You don't need to have the "right words" for what happened. Book a free consult and we'll take it from there.</p>
+            <a href="https://calendly.com/[DATA_NEEDED]" class="btn btn-primary btn-large">Schedule Your Free Consult</a>
+            <p style="margin-top: 20px; font-size: 0.9em;">
+                <strong>Questions?</strong> Call us at <a href="tel:2013358271">(201) 335-8271</a> or email <a href="mailto:info@vidawellnesscounseling.com">info@vidawellnesscounseling.com</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Vida Wellness and Counseling Services. All rights reserved. | Licensed in New Jersey.</p>
+            <p>
+                <a href="https://www.zocdoc.com/practice/vida-wellness-and-counseling-services-99337" target="_blank">Zocdoc</a> ·
+                <a href="https://www.psychologytoday.com/us/therapists/maria-luisa-molina-hackensack-nj/1118120" target="_blank">Psychology Today</a> ·
+                <a href="https://www.linkedin.com/company/vida-wellness-counseling" target="_blank">LinkedIn</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
